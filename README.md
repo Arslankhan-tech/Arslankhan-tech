@@ -2,9 +2,9 @@
 
 ### 💻 Software Developer | 🎮 Game Developer | 🎥 Content Creator | 🏢 Agency Founder
 
-I am passionate about building software, creating digital products, exploring emerging technologies, and sharing my learning journey.
+Building digital products, exploring AI, developing games, and sharing my learning journey.
 
-I believe in **learning by building, building by experimenting, and growing by creating.**
+**Build • Learn • Create • Innovate**
 
 ---
 
@@ -14,14 +14,13 @@ I believe in **learning by building, building by experimenting, and growing by c
 - 📱 Cross-Platform App Development with Flutter
 - 🎮 Game Development with Unity, Unreal Engine & Godot
 - 🤖 AI, LLMs & Prompt Engineering
-- 🧠 Exploring Rust and Systems Programming
+- 🧠 Exploring AI-powered development tools
 - 🎥 Creating Programming & Technology Content
 - 🏢 Building a Digital Agency
-- 🌱 Learning, experimenting and building real-world projects
 
 ---
 
-## 🛠️ Tech Stack & Technologies
+## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
 
@@ -30,7 +29,6 @@ I believe in **learning by building, building by experimenting, and growing by c
 ![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python)
 ![Dart](https://img.shields.io/badge/Dart-111827?style=for-the-badge&logo=dart)
 ![Rust](https://img.shields.io/badge/Rust-111827?style=for-the-badge&logo=rust)
-![C](https://img.shields.io/badge/C-111827?style=for-the-badge&logo=c)
 ![C++](https://img.shields.io/badge/C++-111827?style=for-the-badge&logo=cplusplus)
 
 ### 🌐 Full-Stack Development
@@ -59,7 +57,8 @@ I believe in **learning by building, building by experimenting, and growing by c
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-111827?style=for-the-badge&logo=openai)
 ![Anthropic](https://img.shields.io/badge/Anthropic-111827?style=for-the-badge&logo=anthropic)
-![Python](https://img.shields.io/badge/AI_Development-111827?style=for-the-badge&logo=python)
+![LLMs](https://img.shields.io/badge/LLMs-111827?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge)
 
 ### ⚡ AI Coding Tools
 
@@ -94,30 +93,15 @@ I believe in **learning by building, building by experimenting, and growing by c
 
 ## 🏆 Certifications & Achievements
 
-I am continuously learning and working towards industry-recognized certifications.
-
 | Certification | Provider | Status |
 |---|---|---|
 | GitHub Foundations | GitHub | Planned |
 | JavaScript Certification | freeCodeCamp | Planned |
 | Backend Development | freeCodeCamp | Planned |
 | OCI Foundations | Oracle | Planned |
-| Cybersecurity | Cisco | Planned |
 | Generative AI | IBM | Planned |
 
 *Only completed and verified credentials will be listed as earned certifications.*
-
----
-
-## 🎯 My Goals
-
-- Build impactful web and mobile applications.
-- Develop innovative games.
-- Explore AI-powered software and automation.
-- Contribute to open-source projects.
-- Create educational technology content.
-- Build and grow a successful digital agency.
-- Become an all-round software engineer.
 
 ---
 
@@ -125,7 +109,7 @@ I am continuously learning and working towards industry-recognized certification
 
 Sharing my journey, projects, coding knowledge, experiments, and technology insights.
 
-Topics:
+**Content Topics:**
 - Programming & Software Development
 - Web & App Development
 - Game Development
@@ -136,13 +120,24 @@ Topics:
 
 ## 🏢 Agency & Business
 
-Building a digital agency focused on creating modern digital solutions, software products, applications, and innovative experiences.
+Building a digital agency focused on modern websites, mobile applications, games, AI-powered solutions, and innovative digital products.
+
+---
+
+## 🎯 My Vision
+
+- Build impactful software products.
+- Develop innovative games.
+- Create useful AI-powered applications.
+- Contribute to open-source projects.
+- Grow my personal brand.
+- Build a successful digital agency.
 
 ---
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github)](https://github.com/Arslankhan-tech)
+[![GitHub](https://img.shields.io/badge/GitHub-Arslankhan--tech-111827?style=for-the-badge&logo=github)](https://github.com/Arslankhan-tech)
 
 ---
 
