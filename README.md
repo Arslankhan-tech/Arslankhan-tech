@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Arslan Khan 👋
 
-<!--
-**Arslankhan-tech/Arslankhan-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Content Creator | Agency Founder
 
-Here are some ideas to get you started:
+I'm passionate about building digital products, exploring new technologies, and sharing my learning journey.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Working On
+- 🌐 Full-Stack Web Development
+- 📱 Flutter App Development
+- 🎮 Game Development
+- 🤖 AI & Prompt Engineering
+- 🎥 Tech Content Creation
+- 🏢 Building a Digital Agency
+
+### 💻 Technologies I'm Learning
+- Languages: JavaScript, TypeScript, Dart, Python, C++, Rust
+- Frontend: React
+- Backend: Node.js
+- Mobile: Flutter
+- Game Engines: Unity, Unreal Engine
+- AI: LLMs, AI Agents, Prompt Engineering
+- Tools: Git, GitHub, Linux
+
+### 🎯 My Goals
+- Build useful real-world projects.
+- Contribute to open source.
+- Create innovative apps and games.
+- Grow my personal brand and digital agency.
+
+### 🤝 Connect With Me
+- GitHub: https://github.com/Arslankhan-tech
+
+---
+⭐ Building. Learning. Creating.
