@@ -1,7 +1,6 @@
-<p align="center">
-  <img src="https://github.com/Arslankhan-tech/Arslankhan-tech/blob/main/Neon%20Developer%20Gaming%20Workspace.png?raw=true" width="100%" alt="Arslan Khan - Developer Banner" />
-</p>
+\<!-- Profile Banner -->
 
+\<p align="center">   \<img src="[https://github.com/Arslankhan-tech/Arslankhan-tech/blob/main/Neon%20Developer%20Gaming%20Workspace.png?raw=true](https://github.com/Arslankhan-tech/Arslankhan-tech/blob/main/Neon%20Developer%20Gaming%20Workspace.png?raw=true)" width="100%" alt="Arslan Khan - Developer Banner" /> \</p>
 
 # Hey, I'm Arslan Khan! 👋
 
@@ -25,14 +24,14 @@ const arslan = {
 
 ## 🛠️ Tech Stack
 
-| Category              | Technologies |
-| --------------------- | ------------ |
-| Programming Languages |              |
-| Frontend              |              |
-| Backend & Database    |              |
-| App Development       |              |
-| Game Development      |              |
-| Tools & Platforms     |              |
+| Category              | Technologies                                                                                                                                                                        |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Programming Languages | \<img src="[https://skillicons.dev/icons?i=js,ts,python,dart](https://skillicons.dev/icons?i=js,ts,python,dart)" />                                                                 |
+| Frontend              | \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" />                                       |
+| Backend & Database    | \<img src="[https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,firebase,supabase](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,firebase,supabase)" /> |
+| App Development       | \<img src="[https://skillicons.dev/icons?i=flutter,firebase](https://skillicons.dev/icons?i=flutter,firebase)" />                                                                   |
+| Game Development      | \<img src="[https://skillicons.dev/icons?i=unity,unreal,godot](https://skillicons.dev/icons?i=unity,unreal,godot)" />                                                               |
+| Tools & Platforms     | \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,docker](https://skillicons.dev/icons?i=git,github,linux,vscode,docker)" />                                       |
 
 **AI & Development Tools:** OpenCode • Claude Code • OpenAI • LLMs • AI Agents • Prompt Engineering
 
@@ -81,7 +80,11 @@ Sharing coding experiments, tutorials, development projects, and technology insi
 
 ## 🤝 Connect With Me
 
-\<p>   \<a href="[https://github.com/Arslankhan-tech](https://github.com/Arslankhan-tech)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+\<p>
+&#x20; \<a href="[https://github.com/Arslankhan-tech](https://github.com/Arslankhan-tech)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
