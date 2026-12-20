@@ -1,9 +1,6 @@
-&#x20;\<!-- Profile Banner -->
-
-\<p align="center">
-&#x20; \<img src="https://github.com/Arslankhan-tech/Arslankhan-tech/blob/main/Neon%20Developer%20Gaming%20Workspace.png" width="100%" alt="Arslan Khan - Developer Banner" />
-\</p>
-
+<p align="center">
+  <img src="https://github.com/Arslankhan-tech/Arslankhan-tech/blob/main/Neon%20Developer%20Gaming%20Workspace.png?raw=true" width="100%" alt="Arslan Khan - Developer Banner" />
+</p>
 # Hey, I'm Arslan Khan! 👋
 
 ### Software Developer | Game Developer | Content Creator
