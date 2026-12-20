@@ -1,3 +1,9 @@
+&#x20;\<!-- Profile Banner -->
+
+\<p align="center">
+&#x20; \<img src="https://github.com/Arslankhan-tech/Arslankhan-tech/blob/main/Neon%20Developer%20Gaming%20Workspace.png" width="100%" alt="Arslan Khan - Developer Banner" />
+\</p>
+
 # Hey, I'm Arslan Khan! 👋
 
 ### Software Developer | Game Developer | Content Creator
@@ -20,29 +26,29 @@ const arslan = {
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
-|---|---|
-| Languages | ![Languages](https://skillicons.dev/icons?i=js,ts,python,dart,rust,cpp) |
-| Frontend | ![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind) |
-| Backend & Database | ![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,firebase,supabase) |
-| App Development | ![Apps](https://skillicons.dev/icons?i=flutter,dart,firebase) |
-| Game Development | ![Games](https://skillicons.dev/icons?i=unity,unreal,godot) |
-| Tools & Platforms | ![Tools](https://skillicons.dev/icons?i=git,github,linux,vscode,docker) |
+| Category              | Technologies |
+| --------------------- | ------------ |
+| Programming Languages |              |
+| Frontend              |              |
+| Backend & Database    |              |
+| App Development       |              |
+| Game Development      |              |
+| Tools & Platforms     |              |
 
-**AI & Development:** OpenCode • Claude Code • OpenAI • LLMs • AI Agents • Prompt Engineering
+**AI & Development Tools:** OpenCode • Claude Code • OpenAI • LLMs • AI Agents • Prompt Engineering
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arslankhan-tech&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arslankhan-tech&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Arslankhan-tech&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Arslankhan-tech\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Arslankhan-tech&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Arslankhan-tech\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Arslankhan-tech&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=Arslankhan-tech&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Arslankhan-tech\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
@@ -76,16 +82,12 @@ Sharing coding experiments, tutorials, development projects, and technology insi
 
 ## 🤝 Connect With Me
 
-<p>
-  <a href="https://github.com/Arslankhan-tech">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+\<p>   \<a href="[https://github.com/Arslankhan-tech](https://github.com/Arslankhan-tech)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-<p align="center">
-  <b>BUILD • LEARN • CREATE • INNOVATE</b>
-  <br/>
-  Thanks for visiting my profile! ⭐
-</p>
+\<p align="center">
+&#x20; \<b>BUILD • LEARN • CREATE • INNOVATE\</b>
+&#x20; \<br/>
+&#x20; Thanks for visiting my profile! ⭐
+\</p>
